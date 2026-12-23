@@ -1,5 +1,4 @@
 const neostandard = require('neostandard')
-const stylistic = require('@stylistic/eslint-plugin')
 
 module.exports = [
   {
@@ -28,9 +27,6 @@ module.exports = [
         moment: 'readonly',
         Polyglot: 'readonly'
       }
-    },
-    plugins: {
-      '@stylistic': stylistic
     },
     rules: {
       'no-undef': 'off',

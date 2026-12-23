@@ -58,7 +58,6 @@
     "usemin-cli": "^0.6.0"
   },
   "devDependencies": {
-    "@stylistic/eslint-plugin": "6.1.1",
     "eslint": "^10.17.0",
     "husky": "^9.1.7",
     "neostandard": "^0.14.2",
